@@ -1,6 +1,6 @@
 # ∞ JapMala — Sita Ram
 
-JapMala is a minimal, saffron-themed mantra Jap counter with a centered glowing infinity symbol and the **Krishna Das Sita Ram YouTube video** displayed below it.
+JapMala is a minimal, saffron-themed mantra Jap counter with a centered glowing infinity symbol with sound from the **Krishna Das Sita Ram YouTube video**.
 
 **Original video:** https://www.youtube.com/watch?v=c3K1BWeIZyo
 
@@ -8,13 +8,15 @@ JapMala is a minimal, saffron-themed mantra Jap counter with a centered glowing 
 
 ## Features
 
-- The original YouTube video is embedded with the YouTube IFrame Player API, including its native playback controls. The video remains visible; no audio is downloaded, extracted, or rehosted.
-- The center infinity loops show only numbers: completed Japs on the left, target Japs on the right.
-- Minimal saffron and sandalwood-ivory palette with a glowing infinity and floating **सीता राम** text during playback.
-- Customizable targets: 11, 21, 51, 108, 1008, or a custom goal.
-- Automatic estimated counts based on playback position (see accuracy warning below).
-- Settings (⚙) include manual +1, Mark jap, Undo, Reset and synchronization options, keeping the main screen uncluttered.
+- Completed Japs (left) and target (right) are drawn inside the infinity loops and resize to fit.
+- Quick targets: 11, 21, 51, 100, 108, 1008, or custom.
+- Play, mute and volume buttons under the infinity. Sound comes from the YouTube IFrame player.
+- The video is hidden by default; Settings → **Show YouTube video** brings it back.
+- Tap the infinity (or press Space) to count while paused, or to record exact markers during the first play.
+- Animations on each Jap, a progress trace on the infinity, and petals at every mala and at the target.
 - Per-browser local progress persistence.
+
+**Policy note:** YouTube's [Required Minimum Functionality](https://developers.google.com/youtube/terms/required-minimum-functionality) expects a visible player of at least 200×200px. Hiding it does not meet that requirement.
 
 ## Counting accuracy
 
