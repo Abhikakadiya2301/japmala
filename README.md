@@ -8,6 +8,8 @@ JapMala is a minimal, saffron-themed mantra Jap counter with a centered glowing 
 
 ## Features
 
+- Playing and counting stay locked until you choose a target on each visit.
+- Control icons from [Lucide](https://lucide.dev) (ISC license), inlined.
 - Completed Japs (left) and target (right) are drawn inside the infinity loops and resize to fit.
 - Quick targets: 11, 21, 51, 100, 108, 1008, or custom.
 - Play, mute and volume buttons under the infinity. Sound comes from the YouTube IFrame player.
